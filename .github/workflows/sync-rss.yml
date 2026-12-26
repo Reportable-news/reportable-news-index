@@ -1,0 +1,30 @@
+name: Sync Reportable RSS
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '7,37 * * * *'
+permissions:
+  contents: write
+concurrency:
+  group: reportable-rss-sync
+  cancel-in-progress: false
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Check out index repository
+        uses: actions/checkout@v4
+      - name: Generate Lede & Link index
+        run: python3 sync.py
+      - name: Commit only when public index changes
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add README.md releases.json releases.csv
+          if git diff --cached --quiet; then
+            echo 'No new or changed releases.'
+          else
+            git commit -m 'Refresh Reportable release index'
+            git push origin HEAD:main
+          fi
