@@ -5,9 +5,17 @@ A public, machine-readable directory of corporate announcements distributed thro
 - [Reportable](https://reportable.co/) | [Public RSS feed](https://reportablenews.com/feeds.rss)
 - [JSON index](releases.json) | [CSV download](releases.csv)
 
-## Recent announcements (10 indexed)
+## Recent announcements (11 indexed)
 
 Headlines, issuer, publication date and opening paragraph are taken from the RSS feed. For the complete announcement and supporting resources, follow the original release link.
+
+### [Storyline Pros Launches Free AI Visibility Audit to Show Whether a Company Makes the AI Shortlist](<https://newsworthy.reportablenews.com/pr/storyline-pros-launches-free-ai-visibility-audit-to-show-whether-a-company-makes-the-ai-shortlist>)
+
+Newsworthy.ai · 2026-12-29
+
+Storyline Pros, the communications firm that helps disruptive companies become impossible to ignore, today launched a free AI Visibility Audit that shows companies whether Google, ChatGPT and Claude name them when buyers ask for recommendations in their category.
+
+[Read the full announcement](<https://newsworthy.reportablenews.com/pr/storyline-pros-launches-free-ai-visibility-audit-to-show-whether-a-company-makes-the-ai-shortlist>)
 
 ### [Wendt Partners Secures SOC 2 Type 2 and ISO 27001 for Third Straight Year](<https://wendtpartners.reportablenews.com/pr/wendt-partners-third-year-soc-2-type-2-iso-27001>)
 
