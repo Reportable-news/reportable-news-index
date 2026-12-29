@@ -5,9 +5,17 @@ A public, machine-readable directory of corporate announcements distributed thro
 - [Reportable](https://reportable.co/) | [Public RSS feed](https://reportablenews.com/feeds.rss)
 - [JSON index](releases.json) | [CSV download](releases.csv)
 
-## Recent announcements (11 indexed)
+## Recent announcements (12 indexed)
 
 Headlines, issuer, publication date and opening paragraph are taken from the RSS feed. For the complete announcement and supporting resources, follow the original release link.
+
+### [AI Agents Shop for Insurance With Limited Choices and Prices Off by up to 40%. Jerry Changes That.](<https://jerry-ai.reportablenews.com/pr/ai-agents-shop-for-insurance-with-limited-choices-and-prices-off-by-up-to-40-jerry-changes-that>)
+
+Jerry.ai · 2026-12-29
+
+Jerry, the nationwide licensed insurance agency that has saved its 5+ million customers over $1 billion in premiums, today opened its platform to AI agents. Until now, personal AI agents such as Meta Muse, ChatGPT Dots, Claude Duet and Gemini Tasks have had two suboptimal ways to shop for insurance: comparison sites, whose estimates rarely match what people end up paying, or insurers' own sites, which give real prices one company at a time and make it hard to compare coverage side by side. Jerry replaces both with a single connection. For AI companies competing on user experience, it's the difference between an agent people trust to save them real money and one that leaves them with sticker shock at checkout and no way to know if they got the best deal.
+
+[Read the full announcement](<https://jerry-ai.reportablenews.com/pr/ai-agents-shop-for-insurance-with-limited-choices-and-prices-off-by-up-to-40-jerry-changes-that>)
 
 ### [Storyline Pros Launches Free AI Visibility Audit to Show Whether a Company Makes the AI Shortlist](<https://newsworthy.reportablenews.com/pr/storyline-pros-launches-free-ai-visibility-audit-to-show-whether-a-company-makes-the-ai-shortlist>)
 
